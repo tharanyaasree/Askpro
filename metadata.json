@@ -1,0 +1,6 @@
+{
+  "name": "AskPro",
+  "description": "A gorgeous peer-to-peer technical doubt solving platform with specialized expertise leaderboards and an instant AI tutor chatbot powered by Gemini 3.5 Flash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
